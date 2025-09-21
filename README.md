@@ -1,97 +1,146 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Matrimony App
 
-# Getting Started
+A modern matrimony application built with React Native, featuring profile browsing, detailed profile views, and intuitive swipe-based interactions.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## Project Information
 
-## Step 1: Start Metro
+- **Created**: September 2024
+- **React Native Version**: 0.80.0
+- **Node.js Version**: >=18
+- **Platform**: iOS & Android
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## Features
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+### Profile Browsing
+- Swipe through profiles with smooth animations
+- Like, reject, or shortlist profiles
+- Horizontal image gallery with multiple photos per profile
+- Detailed profile information display
 
-```sh
-# Using npm
-npm start
+### Navigation
+- **My Matches**: Browse through available profiles
+- **Daily Recommendations**: Swipe-based profile discovery
+- **Profile View**: Detailed profile information with image gallery
 
-# OR using Yarn
-yarn start
+### User Experience
+- Responsive design for both iOS and Android
+- Smooth animations and transitions
+- Professional UI with React Native Elements
+- Safe area handling for modern devices
+
+## Tech Stack
+
+- **React Native** 0.80.0
+- **TypeScript** 5.0.4
+- **Redux Toolkit** 2.9.0
+- **React Navigation** 7.x
+- **React Native Elements** 3.4.3
+- **React Native Vector Icons** 10.3.0
+
+## Project Structure
+
+```
+src/
+├── assets/
+│   └── profiles.json          # Profile data
+├── navigation/
+│   └── StackNavigator.tsx     # Navigation configuration
+├── screens/
+│   ├── MyMatches.tsx          # Main profile browsing
+│   ├── DailyRecommendation.tsx # Swipe-based discovery
+│   └── ProfileView.tsx        # Detailed profile view
+├── services/
+│   └── profileService.ts      # Data service
+├── store/
+│   ├── store.ts              # Redux store
+│   ├── profileSlice.ts       # Profile state management
+│   └── selectors.ts          # State selectors
+└── types/
+    └── Profile.ts            # TypeScript interfaces
 ```
 
-## Step 2: Build and run your app
+## Getting Started
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+### Prerequisites
 
-### Android
+- Node.js (>=18)
+- React Native CLI
+- Android Studio (for Android)
+- Xcode (for iOS)
 
-```sh
-# Using npm
+### Installation
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+2. Install iOS dependencies (iOS only):
+   ```bash
+   cd ios && pod install
+   ```
+
+### Running the App
+
+#### Android
+```bash
 npm run android
-
-# OR using Yarn
-yarn android
 ```
 
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
+#### iOS
+```bash
 npm run ios
-
-# OR using Yarn
-yarn ios
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+### Development Scripts
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+```bash
+npm start          # Start Metro bundler
+npm run android    # Run on Android
+npm run ios        # Run on iOS
+npm run lint       # Run ESLint
+npm test           # Run tests
+```
 
-## Step 3: Modify your app
+## Dependencies
 
-Now that you have successfully run the app, let's make changes!
+### Core Dependencies
+- `react-native`: 0.80.0
+- `react`: 19.1.0
+- `@reduxjs/toolkit`: 2.9.0
+- `react-redux`: 9.2.0
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+### UI & Navigation
+- `@react-navigation/native`: 7.1.17
+- `@react-navigation/native-stack`: 7.3.26
+- `react-native-elements`: 3.4.3
+- `react-native-vector-icons`: 10.3.0
+- `react-native-safe-area-context`: 5.6.1
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+### Additional Libraries
+- `react-native-deck-swiper`: 2.0.19
+- `react-native-linear-gradient`: 2.8.3
+- `react-native-toast-message`: 2.1.7
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+## Troubleshooting
 
-## Congratulations! :tada:
+### Common Issues
 
-You've successfully run and modified your React Native App. :partying_face:
+1. **Metro bundler issues**:
+   ```bash
+   npx react-native start --reset-cache
+   ```
 
-### Now what?
+2. **Android build issues**:
+   ```bash
+   cd android && ./gradlew clean && cd .. && npx react-native run-android
+   ```
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+3. **iOS build issues**:
+   ```bash
+   npx react-native run-ios --reset-cache
+   ```
 
-# Troubleshooting
+## License
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+This project is licensed under the MIT License.

@@ -1,0 +1,263 @@
+[
+  {
+    "id": 1,
+    "name": "Priya Sharma",
+    "age": 25,
+    "location": "Mumbai, India",
+    "occupation": "Software Engineer",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    ],
+    "about": "I'm a passionate software engineer who loves to travel and explore new technologies. Looking for someone who shares similar interests and values family.",
+    "height": "5 ft 2 in",
+    "religion": "Hindu",
+    "education": "B.Tech Computer Science",
+    "familyDetails": {
+      "father": "Businessman",
+      "mother": "Homemaker",
+      "siblings": "1 Younger Brother"
+    },
+    "lifestyle": {
+      "diet": "Vegetarian",
+      "hobbies": "Reading, Music, Travel"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ananya Reddy",
+    "age": 27,
+    "location": "Bangalore, India",
+    "occupation": "Product Manager",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    ],
+    "about": "Product manager with a love for innovation and creativity. I enjoy reading, cooking, and spending time with family. Looking for a life partner who values honesty and communication.",
+    "height": "5 ft 4 in",
+    "religion": "Hindu",
+    "education": "MBA Marketing",
+    "familyDetails": {
+      "father": "Engineer",
+      "mother": "Teacher",
+      "siblings": "1 Elder Sister"
+    },
+    "lifestyle": {
+      "diet": "Non-Vegetarian",
+      "hobbies": "Cooking, Reading, Photography"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Kavya Patel",
+    "age": 24,
+    "location": "Ahmedabad, India",
+    "occupation": "Doctor",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1619895862022-09114b41f16f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    ],
+    "about": "Dedicated doctor who believes in helping others and making a positive impact. I love classical music, yoga, and spending quality time with loved ones.",
+    "height": "5 ft 3 in",
+    "religion": "Hindu",
+    "education": "MBBS",
+    "familyDetails": {
+      "father": "Doctor",
+      "mother": "Nurse",
+      "siblings": "1 Elder Sister"
+    },
+    "lifestyle": {
+      "diet": "Vegetarian",
+      "hobbies": "Classical Music, Yoga, Reading"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Sneha Gupta",
+    "age": 26,
+    "location": "Delhi, India",
+    "occupation": "Marketing Manager",
+    "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    ],
+    "about": "Creative marketing professional with a passion for storytelling and brand building. I enjoy photography, hiking, and exploring new cuisines. Seeking a partner who appreciates life's simple pleasures.",
+    "height": "5 ft 5 in",
+    "religion": "Hindu",
+    "education": "MBA Marketing",
+    "familyDetails": {
+      "father": "Government Officer",
+      "mother": "Teacher",
+      "siblings": "1 Younger Brother"
+    },
+    "lifestyle": {
+      "diet": "Non-Vegetarian",
+      "hobbies": "Photography, Hiking, Cooking"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Rhea Singh",
+    "age": 23,
+    "location": "Chennai, India",
+    "occupation": "Teacher",
+    "image": "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1619895862022-09114b41f16f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    ],
+    "about": "Passionate educator who loves working with children and making a difference in their lives. I enjoy dancing, painting, and volunteering for social causes. Looking for someone who shares my values and dreams.",
+    "height": "5 ft 1 in",
+    "religion": "Sikh",
+    "education": "B.Ed",
+    "familyDetails": {
+      "father": "Businessman",
+      "mother": "Homemaker",
+      "siblings": "2 Younger Sisters"
+    },
+    "lifestyle": {
+      "diet": "Vegetarian",
+      "hobbies": "Dancing, Painting, Volunteering"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Meera Joshi",
+    "age": 28,
+    "location": "Pune, India",
+    "occupation": "Architect",
+    "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1502323777036-f29e3972d82f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1521146764736-56c929d59c83?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    ],
+    "about": "Creative architect with a passion for sustainable design. I love sketching, traveling to historic places, and trying new cuisines. Looking for someone who appreciates art and has a zest for life.",
+    "height": "5 ft 6 in",
+    "religion": "Hindu",
+    "education": "B.Arch",
+    "familyDetails": {
+      "father": "Engineer",
+      "mother": "Artist",
+      "siblings": "1 Younger Brother"
+    },
+    "lifestyle": {
+      "diet": "Vegetarian",
+      "hobbies": "Sketching, Travel, Art"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Aditi Kapoor",
+    "age": 26,
+    "location": "Jaipur, India",
+    "occupation": "Fashion Designer",
+    "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1554151228-14d9def656e4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    ],
+    "about": "Fashion designer who believes in expressing creativity through clothing. I enjoy yoga, reading fashion magazines, and exploring local markets. Seeking a partner who supports my dreams and shares similar values.",
+    "height": "5 ft 3 in",
+    "religion": "Hindu",
+    "education": "Fashion Design",
+    "familyDetails": {
+      "father": "Businessman",
+      "mother": "Fashion Designer",
+      "siblings": "1 Elder Sister"
+    },
+    "lifestyle": {
+      "diet": "Vegetarian",
+      "hobbies": "Yoga, Fashion, Shopping"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Nisha Agarwal",
+    "age": 29,
+    "location": "Kolkata, India",
+    "occupation": "Journalist",
+    "image": "https://images.unsplash.com/photo-1619895862022-09114b41f16f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1619895862022-09114b41f16f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    ],
+    "about": "Investigative journalist passionate about social causes and storytelling. I love reading, writing, and exploring different cultures. Looking for an intellectually curious partner who values meaningful conversations.",
+    "height": "5 ft 4 in",
+    "religion": "Hindu",
+    "education": "MA Journalism",
+    "familyDetails": {
+      "father": "Professor",
+      "mother": "Writer",
+      "siblings": "1 Younger Brother"
+    },
+    "lifestyle": {
+      "diet": "Vegetarian",
+      "hobbies": "Reading, Writing, Travel"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Riya Malhotra",
+    "age": 24,
+    "location": "Chandigarh, India",
+    "occupation": "Physiotherapist",
+    "image": "https://images.unsplash.com/photo-1502323777036-f29e3972d82f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1502323777036-f29e3972d82f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1521146764736-56c929d59c83?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    ],
+    "about": "Dedicated physiotherapist who loves helping people recover and stay healthy. I enjoy swimming, hiking, and spending time in nature. Seeking someone who values health, fitness, and has a positive outlook on life.",
+    "height": "5 ft 2 in",
+    "religion": "Hindu",
+    "education": "BPT",
+    "familyDetails": {
+      "father": "Doctor",
+      "mother": "Nurse",
+      "siblings": "1 Elder Brother"
+    },
+    "lifestyle": {
+      "diet": "Vegetarian",
+      "hobbies": "Swimming, Hiking, Nature"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Sakshi Verma",
+    "age": 27,
+    "location": "Lucknow, India",
+    "occupation": "Banker",
+    "image": "https://images.unsplash.com/photo-1521146764736-56c929d59c83?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1521146764736-56c929d59c83?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1554151228-14d9def656e4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    ],
+    "about": "Finance professional with a love for numbers and strategic planning. I enjoy cooking, gardening, and classical music. Looking for a life partner who values stability, family, and has a good sense of humor.",
+    "height": "5 ft 3 in",
+    "religion": "Hindu",
+    "education": "MBA Finance",
+    "familyDetails": {
+      "father": "Bank Manager",
+      "mother": "Teacher",
+      "siblings": "1 Younger Sister"
+    },
+    "lifestyle": {
+      "diet": "Vegetarian",
+      "hobbies": "Cooking, Gardening, Music"
+    }
+  }
+]
